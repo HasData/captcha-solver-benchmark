@@ -1,5 +1,9 @@
 # CAPTCHA Solving Services Benchmark
 
+Published by HasData, the company behind the [Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=captcha-solver-benchmark).
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=captcha-solver-benchmark) | [API documentation](https://docs.hasdata.com/apis/web-scraping-api/quickstart?utm_source=github&utm_medium=syndication&utm_campaign=captcha-solver-benchmark)
+
 ![Python 3.11 or newer badge](https://img.shields.io/badge/python-3.11+-blue) ![Playwright automation badge](https://img.shields.io/badge/Playwright-Automation-green)
 
 [![HasData, the company that ran the benchmark](banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=captcha-solving&utm_content=captcha-solver-benchmark-readme)
