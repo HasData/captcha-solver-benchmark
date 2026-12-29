@@ -17,7 +17,7 @@ Each service gets its own folder with identical scripts.
 | **2Captcha** | `2captcha-python` |
 | **Anti-Captcha** | `anticaptchaofficial` |
 | **CapMonster** | `capmonstercloudclient` |
-| **DeathByCaptcha** | `deathbycaptcha` |
+| **DeathByCaptcha** | `deathbycaptcha.py`, bundled in the folder |
 | **SolveCaptcha** | - |
 
 SolveCaptcha runs over plain HTTP, no SDK involved.
@@ -65,7 +65,7 @@ Three steps and the key.
 Standard clone, nothing global.
 
 ```bash
-git clone https://github.com/your-username/captcha-solver-benchmark.git
+git clone https://github.com/HasData/captcha-solver-benchmark.git
 cd captcha-solver-benchmark
 ```
 
@@ -89,13 +89,13 @@ playwright install
 
 **CapMonster**
 ```bash
-pip install capmonstercloudclient playwright
+pip install capmonstercloudclient requests playwright
 playwright install
 ```
 
 **DeathByCaptcha**
 ```bash
-pip install deathbycaptcha playwright
+pip install requests playwright
 playwright install
 ```
 

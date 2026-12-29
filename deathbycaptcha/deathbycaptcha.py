@@ -70,7 +70,10 @@ Visit http://www.deathbycaptcha.com/user/api for updates.
 
 import base64
 import errno
-import imghdr
+try:
+    import imghdr
+except ImportError:  # imghdr left the standard library in Python 3.13
+    imghdr = None
 import random
 import select
 import socket
@@ -121,7 +124,7 @@ def _load_image(captcha):
             captcha_file.close()
     if not len(img):
         raise ValueError('CAPTCHA image is empty')
-    elif imghdr.what(None, img) is None:
+    elif imghdr is not None and imghdr.what(None, img) is None:
         raise TypeError('Unknown CAPTCHA image type')
     else:
         return img
