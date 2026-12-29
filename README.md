@@ -166,6 +166,8 @@ Scripts write timing and success data to text files, one line per attempt:
 
 The benchmark ran 50 attempts per service per type. CapMonster took Turnstile in 6.24 seconds where 2Captcha needed 16.96, the same CapMonster managed 14% accuracy on legacy image CAPTCHAs, and SolveCaptcha hit 94% on Invisible reCAPTCHA. The full tables live in **[Top 5 CAPTCHA Solving Services in 2026](https://hasdata.com/blog/captcha-solving?utm_source=github&utm_medium=syndication&utm_campaign=captcha-solving&utm_content=captcha-solver-benchmark-readme)**.
 
+This benchmark was run by the HasData team. HasData is a web scraping API for high-volume structured data, with [ready APIs for more than 30 sources](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=captcha-solving&utm_content=captcha-solver-benchmark-readme-link) under one key.
+
 ## Disclaimer
 
 These scripts are for **educational and benchmarking purposes only**. Learn more about [the legality of web scraping](https://hasdata.com/blog/is-web-scraping-legal?utm_source=github&utm_medium=syndication&utm_campaign=captcha-solving&utm_content=captcha-solver-benchmark-readme). 
