@@ -10,7 +10,7 @@ This repo is a companion to our full analysis: **[Top 5 CAPTCHA Solving Services
 
 ## Services Tested
 
-Each service gets its own folder with identical scripts.
+Each service gets its own folder with the same tests, adapted to its API. Audio CAPTCHA is tested only for 2Captcha, the one service of the five that supports it.
 
 | Service | Python SDK |
 |---------|-----------|
@@ -25,7 +25,7 @@ SolveCaptcha runs over plain HTTP, no SDK involved.
 ## CAPTCHA Types
 
 -  **Image CAPTCHA**. Normal CAPTCHA
--  **Audio CAPTCHA**. Speech-to-text transcription
+-  **Audio CAPTCHA**. Speech-to-text transcription (2Captcha only)
 - **reCAPTCHA v2**. Google's checkbox challenge
 -  **reCAPTCHA Invisible**. Background verification
 - **Cloudflare Turnstile**. Cloudflare's CAPTCHA alternative
@@ -54,7 +54,7 @@ captcha-solver-benchmark/
 └── solvecaptcha/
 ```
 
-Each folder contains identical scripts adapted for that service's API.
+The other folders hold the same scripts adapted for that service's API, without `audio.py` and `audio/`. DeathByCaptcha also has no `balance.py` and bundles its client as `deathbycaptcha.py`.
 
 ## Installation
 
@@ -115,7 +115,9 @@ Edit the script you want to run and replace:
 API_KEY = "YOUR-API-KEY"
 ```
 
-Every vendor issues the key on sign-up.
+Anti-Captcha scripts name it `ANTI_CAPTCHA_KEY` in `image.py`, `recaptcha2.py` and `recaptcha-invisible.py`, and `balance.py` passes it straight to `solver.set_key(...)`. DeathByCaptcha logs in with a username and password instead: `DBC_USERNAME` and `DBC_PASSWORD` (`username` and `password` in `turnstile.py`).
+
+Every vendor issues the credentials on sign-up.
 
 ## Usage
 
@@ -140,7 +142,7 @@ Each script accepts these parameters (edit directly in the file):
 
 | Parameter | Description |
 |-----------|-------------|
-| `API_KEY` | Your service API key |
+| `API_KEY` | Your service API key (see step 3 for Anti-Captcha and DeathByCaptcha) |
 | `IMAGE_FILE` / `AUDIO_FILE` | Path to test file |
 | `SITE_KEY` | CAPTCHA site key from target page |
 | `URL` | Target page URL |
